@@ -12,6 +12,6 @@ I'm passionate about finding those pesky bugs and ensuring a smooth user experie
 **Let's Connect:**
 
 *   https://www.linkedin.com/in/mi%C5%82osz-kordzi%C5%84ski-a85947254
-*   Email: miloszk.kontakt@gmail.com 
+*   miloszk.kontakt@gmail.com 
 
 Feel free to explore my wiki to learn more about my skills, experience, and goals! 🚀
